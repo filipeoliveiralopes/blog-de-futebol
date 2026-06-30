@@ -1,76 +1,79 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu blog tech</title>
+    <title>Meu blog de futebol</title>
     <style>
         body {
-            background-color: #f1f3f4;
             font-family: Arial, sans-serif;
             margin: 0;
-            padding: 20px;
-            display: flex;
-            justify-content: center;
+            padding: 20px 0; /* Dá um espaço no topo da página */
+            background-color: #ffffff;
         }
 
-        .container {
-            background-color: white;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
+        /* AJUSTADO: Agora a barra tem tamanho máximo e fica centralizada com espaço em branco nas pontas */
+        .header-container {
+            background-color: #2b426e; 
+            color: white;
+            text-align: center;
             padding: 24px;
-            max-width: 500px;
-            width: 100%;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            margin: 0 auto 30px auto; /* O 'auto' centraliza o bloco na tela */
+            max-width: 800px; /* Garante que ela tenha a mesma largura do conteúdo abaixo */
+            width: 90%; /* Mantém responsivo em telas menores */
         }
 
-        h1 {
+        .header-container h1 {
+            margin: 0 0 10px 0;
             font-size: 32px;
-            font-weight: bold;
-            margin-top: 0;
-            margin-bottom: 15px;
-            color: #000000;
         }
 
-        h2 {
-            font-size: 26px;
-            font-weight: bold;
-            margin-top: 25px;
-            margin-bottom: 15px;
-            color: #000000;
-        }
-
-        p {
+        .header-container p {
+            margin: 0;
             font-size: 16px;
-            line-height: 1.4;
-            color: #000000;
-            margin-top: 0;
-            margin-bottom: 15px;
         }
 
-        .autor {
-            margin-bottom: 25px;
+        /* Área do texto do post */
+        .post-container {
+            max-width: 800px;
+            width: 90%;
+            margin: 0 auto;
+            padding: 0; /* Alinha perfeitamente com a borda da barra azul acima */
+        }
+
+        .post-title {
+            color: #2b426e;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .post-author {
+            color: #555555;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .post-content {
+            color: #333333;
+            font-size: 16px;
+            line-height: 1.6;
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>Meu blog tech</h1>
-        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+    <div class="header-container">
+        <h1>Meu blog de futebol</h1>
+        <p>Vou compartilhar conhecimentos sobre futebol</p>
+    </div>
 
-        <h2>Meu primeiro post</h2>
-        <p class="autor">Por: Marcelo Paludetto</p>
-
-        <p>
-            Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação 
-            e curiosidades da área de tecnologia.
+    <div class="post-container">
+        <h2 class="post-title">Meu primeiro post</h2>
+        <div class="post-author">Por: Filipe Josiel</div>
+        <p class="post-content">
+            Boas-vindas ao meu novo blog! Aqui vou falar sobre futebol.
         </p>
     </div>
 
 </body>
 </html>
-
-
-
-
